@@ -1,4 +1,4 @@
-# Savory — Recipe App (GUVI Mini Project 2)
+# Savory — Recipe App 
 
 A complete React JS + Tailwind CSS application using fetch and the live public TheMealDB v1 API. The project is frontend-only, as the brief does not require a backend or database. Favorites are saved in each browser using localStorage. Recipe data and imagery belong to TheMealDB; the app credits the source.
 
